@@ -16,7 +16,7 @@ public class BiasedShuffle {
 
         // Incorrect shuffling
         for (int i = 0; i < N; i++) {
-            int r = rand.nextInt(N); // WRONG: should shrink range
+            int r = rand.nextInt(N);
             int temp = shuffled[i];
             shuffled[i] = shuffled[r];
             shuffled[r] = temp;
@@ -24,4 +24,5 @@ public class BiasedShuffle {
 
         return shuffled;
     }
+
 }
